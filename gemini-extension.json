@@ -1,0 +1,13 @@
+{
+  "name": "cold-plunge-journal",
+  "version": "1.0.0",
+  "description": "Ask about your cold plunges: sessions, water temperature and duration trends, streaks and personal bests. Your own Cold Plunge Journal data, read-only; connect with a one-time code from the Cold Plunge Journal app. By Adelyons.",
+  "mcpServers": {
+    "kelvin": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/kelvin/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
